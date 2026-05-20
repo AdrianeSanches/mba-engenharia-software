@@ -4,7 +4,6 @@ import java.time.LocalDate;
 
 /**
  * Classe para testar o sistema de viagens.
- * No IntelliJ: clique com o botão direito neste arquivo → Run 'Main.main()'
  */
 public class Main {
 
@@ -69,7 +68,6 @@ public class Main {
         }
     }
 
-    /** Mostra detalhes conforme o tipo real do item (polimorfismo). */
     private static String detalheDoItem(ItemPacote item) {
         if (item instanceof Hospedagem) {
             Hospedagem h = (Hospedagem) item;
